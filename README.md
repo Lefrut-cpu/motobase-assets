@@ -1,0 +1,1 @@
+# motobase-assets
